@@ -1,0 +1,12 @@
+# Database credentials
+dbtest.php
+
+# Private SSH keys
+*.pem
+
+# Environment variables
+.env
+
+# Temporary files
+*.log
+*.tmp
